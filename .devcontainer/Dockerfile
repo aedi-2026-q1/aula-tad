@@ -1,3 +1,3 @@
 FROM mcr.microsoft.com/devcontainers/base:alpine-3.19
 
-RUN sudo apk add valgrind
+RUN sudo apk add clang valgrind
