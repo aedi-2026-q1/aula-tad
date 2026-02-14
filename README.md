@@ -27,6 +27,7 @@ Cada diretório contém um projeto independente com seu próprio Makefile:
 aula03-04-tad/
 ├── array/              ← TAD Array com tipo opaco
 ├── array_dinamico/     ← Array com redimensionamento dinâmico
+├── array_generic/      ← Array genérico usando void* (sem tipo Element)
 ├── matriz/             ← TAD Matriz 2D
 └── string_buffer/      ← Buffer de string eficiente
 ```
@@ -87,13 +88,21 @@ Array que cresce dinamicamente conforme necessário.
 - **Compilar**: `cd array_dinamico && make`
 - **Executar**: `make run`
 
+### `array_generic/`
+Array genérico usando void* para armazenar qualquer tipo de dado.
+Demonstra programação genérica em C sem typedef Element.
+- **Compilar**: `cd array_generic && make`
+- **Executar**: `make run`
+- **Demo de void***: `make void_pointer_demo`
+
 ### `matriz/`
 TAD para matriz 2D de inteiros.
 - **Compilar**: `cd matriz && make`
 - **Executar**: `make run`
 
 ### `string_buffer/`
-Buffer de string com concatenação eficiente.
+Buffer de string com concatenação eficiente usando array dinâmico interno.
+Demonstra o problema O(n²) vs O(n) ao concatenar strings em loop.
 - **Compilar**: `cd string_buffer && make`
 - **Executar**: `make run`
 
@@ -107,7 +116,3 @@ CFLAGS = -Wall -pedantic
 ```
 
 Para alterar o compilador ou flags, edite o Makefile do projeto específico.
-
-## 📋 Detalhes de Implementação
-
-Consulte os README.md de cada TAD para detalhes sobre implementação, interface e exemplos de uso.
